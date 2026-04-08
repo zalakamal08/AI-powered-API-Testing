@@ -1,0 +1,9 @@
+target/
+*.class
+*.jar
+!target/ai-api-testing-*.jar
+.idea/
+*.iml
+.vscode/
+dependency-reduced-pom.xml
+*.log
